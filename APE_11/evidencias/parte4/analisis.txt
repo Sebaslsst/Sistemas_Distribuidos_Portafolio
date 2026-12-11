@@ -1,0 +1,38 @@
+========================================================================
+APE 11 - ANALISIS DE FALLAS BIZANTINAS
+========================================================================
+
+ESCENARIO: 0 NODO(S) BIZANTINO(S)
+Nodos totales: 4
+Nodos honestos: 4
+Nodos requeridos (3f+1): 1
+Cumple condicion: SI
+Rondas ejecutadas: 3
+Rondas con acuerdo: 3
+Rondas sin acuerdo: 0
+Porcentaje de acuerdo: 100.00%
+
+ESCENARIO: 1 NODO(S) BIZANTINO(S)
+Nodos totales: 4
+Nodos honestos: 3
+Nodos requeridos (3f+1): 4
+Cumple condicion: SI
+Rondas ejecutadas: 3
+Rondas con acuerdo: 3
+Rondas sin acuerdo: 0
+Porcentaje de acuerdo: 100.00%
+
+ESCENARIO: 2 NODO(S) BIZANTINO(S)
+Nodos totales: 4
+Nodos honestos: 2
+Nodos requeridos (3f+1): 7
+Cumple condicion: NO
+Rondas ejecutadas: 3
+Rondas con acuerdo: 0
+Rondas sin acuerdo: 3
+Porcentaje de acuerdo: 0.00%
+
+========================================================================
+Maximo teorico de fallas tolerables: 1
+Experimentos realizados: 9
+========================================================================

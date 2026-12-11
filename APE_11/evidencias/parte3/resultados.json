@@ -1,0 +1,566 @@
+[
+    {
+        "escenario": "A",
+        "transaccion": "BIZ-A-1",
+        "rondaId": "7c7da8e9-03cf-4a13-b996-8a1b89477952",
+        "bizantinos": [],
+        "acuerdo_honestos": true,
+        "nodos": [
+            {
+                "rondaId": "7c7da8e9-03cf-4a13-b996-8a1b89477952",
+                "transaccionId": "BIZ-A-1",
+                "coordinador": 4,
+                "inicio": 1796993919831,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "7c7da8e9-03cf-4a13-b996-8a1b89477952",
+                "transaccionId": "BIZ-A-1",
+                "coordinador": 4,
+                "inicio": 1796993919832,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "7c7da8e9-03cf-4a13-b996-8a1b89477952",
+                "transaccionId": "BIZ-A-1",
+                "coordinador": 4,
+                "inicio": 1796993919831,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "7c7da8e9-03cf-4a13-b996-8a1b89477952",
+                "transaccionId": "BIZ-A-1",
+                "coordinador": 4,
+                "inicio": 1796993919822,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "A",
+        "transaccion": "BIZ-A-2",
+        "rondaId": "0f69902f-71ba-4a44-93c8-4541e90c532e",
+        "bizantinos": [],
+        "acuerdo_honestos": true,
+        "nodos": [
+            {
+                "rondaId": "0f69902f-71ba-4a44-93c8-4541e90c532e",
+                "transaccionId": "BIZ-A-2",
+                "coordinador": 4,
+                "inicio": 1796993920405,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "0f69902f-71ba-4a44-93c8-4541e90c532e",
+                "transaccionId": "BIZ-A-2",
+                "coordinador": 4,
+                "inicio": 1796993920406,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "0f69902f-71ba-4a44-93c8-4541e90c532e",
+                "transaccionId": "BIZ-A-2",
+                "coordinador": 4,
+                "inicio": 1796993920406,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "0f69902f-71ba-4a44-93c8-4541e90c532e",
+                "transaccionId": "BIZ-A-2",
+                "coordinador": 4,
+                "inicio": 1796993920403,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "A",
+        "transaccion": "BIZ-A-3",
+        "rondaId": "f3ebb8f3-81f2-471b-9e8e-98c1f38e6273",
+        "bizantinos": [],
+        "acuerdo_honestos": true,
+        "nodos": [
+            {
+                "rondaId": "f3ebb8f3-81f2-471b-9e8e-98c1f38e6273",
+                "transaccionId": "BIZ-A-3",
+                "coordinador": 4,
+                "inicio": 1796993920937,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "f3ebb8f3-81f2-471b-9e8e-98c1f38e6273",
+                "transaccionId": "BIZ-A-3",
+                "coordinador": 4,
+                "inicio": 1796993920937,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "f3ebb8f3-81f2-471b-9e8e-98c1f38e6273",
+                "transaccionId": "BIZ-A-3",
+                "coordinador": 4,
+                "inicio": 1796993920937,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "f3ebb8f3-81f2-471b-9e8e-98c1f38e6273",
+                "transaccionId": "BIZ-A-3",
+                "coordinador": 4,
+                "inicio": 1796993920934,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "B",
+        "transaccion": "BIZ-B-1",
+        "rondaId": "5dd9976e-95ec-45e1-936c-561eda99128f",
+        "bizantinos": [
+            1
+        ],
+        "acuerdo_honestos": true,
+        "nodos": [
+            {
+                "rondaId": "5dd9976e-95ec-45e1-936c-561eda99128f",
+                "transaccionId": "BIZ-B-1",
+                "coordinador": 4,
+                "inicio": 1796993921489,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "5dd9976e-95ec-45e1-936c-561eda99128f",
+                "transaccionId": "BIZ-B-1",
+                "coordinador": 4,
+                "inicio": 1796993921489,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "5dd9976e-95ec-45e1-936c-561eda99128f",
+                "transaccionId": "BIZ-B-1",
+                "coordinador": 4,
+                "inicio": 1796993921489,
+                "votos": {
+                    "1": "NO",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "5dd9976e-95ec-45e1-936c-561eda99128f",
+                "transaccionId": "BIZ-B-1",
+                "coordinador": 4,
+                "inicio": 1796993921487,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "B",
+        "transaccion": "BIZ-B-2",
+        "rondaId": "fe39c05d-b731-4581-be40-a36a1823c45b",
+        "bizantinos": [
+            1
+        ],
+        "acuerdo_honestos": true,
+        "nodos": [
+            {
+                "rondaId": "fe39c05d-b731-4581-be40-a36a1823c45b",
+                "transaccionId": "BIZ-B-2",
+                "coordinador": 4,
+                "inicio": 1796993922018,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "fe39c05d-b731-4581-be40-a36a1823c45b",
+                "transaccionId": "BIZ-B-2",
+                "coordinador": 4,
+                "inicio": 1796993922018,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "fe39c05d-b731-4581-be40-a36a1823c45b",
+                "transaccionId": "BIZ-B-2",
+                "coordinador": 4,
+                "inicio": 1796993922018,
+                "votos": {
+                    "1": "NO",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "fe39c05d-b731-4581-be40-a36a1823c45b",
+                "transaccionId": "BIZ-B-2",
+                "coordinador": 4,
+                "inicio": 1796993922015,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "B",
+        "transaccion": "BIZ-B-3",
+        "rondaId": "d3d4629d-96e9-4c7b-9129-5d091f0da127",
+        "bizantinos": [
+            1
+        ],
+        "acuerdo_honestos": true,
+        "nodos": [
+            {
+                "rondaId": "d3d4629d-96e9-4c7b-9129-5d091f0da127",
+                "transaccionId": "BIZ-B-3",
+                "coordinador": 4,
+                "inicio": 1796993922550,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "d3d4629d-96e9-4c7b-9129-5d091f0da127",
+                "transaccionId": "BIZ-B-3",
+                "coordinador": 4,
+                "inicio": 1796993922550,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "d3d4629d-96e9-4c7b-9129-5d091f0da127",
+                "transaccionId": "BIZ-B-3",
+                "coordinador": 4,
+                "inicio": 1796993922550,
+                "votos": {
+                    "1": "NO",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "d3d4629d-96e9-4c7b-9129-5d091f0da127",
+                "transaccionId": "BIZ-B-3",
+                "coordinador": 4,
+                "inicio": 1796993922548,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "C",
+        "transaccion": "BIZ-C-1",
+        "rondaId": "b4f6ed86-5af1-4a4b-975b-401b050ee3bd",
+        "bizantinos": [
+            1,
+            2
+        ],
+        "acuerdo_honestos": false,
+        "nodos": [
+            {
+                "rondaId": "b4f6ed86-5af1-4a4b-975b-401b050ee3bd",
+                "transaccionId": "BIZ-C-1",
+                "coordinador": 4,
+                "inicio": 1796993923101,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "b4f6ed86-5af1-4a4b-975b-401b050ee3bd",
+                "transaccionId": "BIZ-C-1",
+                "coordinador": 4,
+                "inicio": 1796993923100,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "b4f6ed86-5af1-4a4b-975b-401b050ee3bd",
+                "transaccionId": "BIZ-C-1",
+                "coordinador": 4,
+                "inicio": 1796993923100,
+                "votos": {
+                    "1": "NO",
+                    "2": "NO",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "SIN_MAYORIA"
+            },
+            {
+                "rondaId": "b4f6ed86-5af1-4a4b-975b-401b050ee3bd",
+                "transaccionId": "BIZ-C-1",
+                "coordinador": 4,
+                "inicio": 1796993923098,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "C",
+        "transaccion": "BIZ-C-2",
+        "rondaId": "596fca36-7a72-464f-b692-57e0f349af6c",
+        "bizantinos": [
+            1,
+            2
+        ],
+        "acuerdo_honestos": false,
+        "nodos": [
+            {
+                "rondaId": "596fca36-7a72-464f-b692-57e0f349af6c",
+                "transaccionId": "BIZ-C-2",
+                "coordinador": 4,
+                "inicio": 1796993923628,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "596fca36-7a72-464f-b692-57e0f349af6c",
+                "transaccionId": "BIZ-C-2",
+                "coordinador": 4,
+                "inicio": 1796993923628,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "596fca36-7a72-464f-b692-57e0f349af6c",
+                "transaccionId": "BIZ-C-2",
+                "coordinador": 4,
+                "inicio": 1796993923628,
+                "votos": {
+                    "1": "NO",
+                    "2": "NO",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "SIN_MAYORIA"
+            },
+            {
+                "rondaId": "596fca36-7a72-464f-b692-57e0f349af6c",
+                "transaccionId": "BIZ-C-2",
+                "coordinador": 4,
+                "inicio": 1796993923626,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    },
+    {
+        "escenario": "C",
+        "transaccion": "BIZ-C-3",
+        "rondaId": "b6c9364c-b0b1-48dc-ab7b-2f32b6824d6d",
+        "bizantinos": [
+            1,
+            2
+        ],
+        "acuerdo_honestos": false,
+        "nodos": [
+            {
+                "rondaId": "b6c9364c-b0b1-48dc-ab7b-2f32b6824d6d",
+                "transaccionId": "BIZ-C-3",
+                "coordinador": 4,
+                "inicio": 1796993924159,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "b6c9364c-b0b1-48dc-ab7b-2f32b6824d6d",
+                "transaccionId": "BIZ-C-3",
+                "coordinador": 4,
+                "inicio": 1796993924159,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            },
+            {
+                "rondaId": "b6c9364c-b0b1-48dc-ab7b-2f32b6824d6d",
+                "transaccionId": "BIZ-C-3",
+                "coordinador": 4,
+                "inicio": 1796993924159,
+                "votos": {
+                    "1": "NO",
+                    "2": "NO",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "SIN_MAYORIA"
+            },
+            {
+                "rondaId": "b6c9364c-b0b1-48dc-ab7b-2f32b6824d6d",
+                "transaccionId": "BIZ-C-3",
+                "coordinador": 4,
+                "inicio": 1796993924156,
+                "votos": {
+                    "1": "SI",
+                    "2": "SI",
+                    "3": "SI",
+                    "4": "SI"
+                },
+                "estado": "APROBADA"
+            }
+        ]
+    }
+]

@@ -1,0 +1,32 @@
+server:
+  port: ${SERVER_PORT:8087}
+
+spring:
+  application:
+    name: servicio-consenso
+
+  rabbitmq:
+    host: ${RABBITMQ_HOST:rabbitmq}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USER}
+    password: ${RABBITMQ_PASS}
+    virtual-host: /
+
+consenso:
+  nodo-id: ${NODO_ID:1}
+  total-nodos: ${TOTAL_NODOS:4}
+  timeout-eleccion-ms: 3000
+  timeout-coordinador-ms: 6000
+  heartbeat-ms: 2000
+  voto-local: ${VOTO_LOCAL:SI}
+  timeout-votacion-ms: 10000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    com.empresa.consenso: INFO

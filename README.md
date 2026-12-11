@@ -76,6 +76,20 @@ Implementación de componentes para recibir y procesar mensajes de telemetría v
 
 **Tecnologías:** Java, Spring Boot, Spring AMQP, RabbitMQ, Maven, Docker y H2.
 
+### APE 9 - Exclusión mutua distribuida
+
+Implementación y comparación de algoritmos de exclusión mutua distribuida.
+
+### APE 11 - Tolerancia a fallas bizantinas
+
+- Elección de coordinador mediante Bully.
+- Votación distribuida entre cuatro nodos.
+- Simulación de nodos bizantinos.
+- Análisis de nueve rondas experimentales.
+- Evaluación de la condición N >= 3f + 1.
+
+**Tecnologías:** Java, Spring Boot, RabbitMQ, PostgreSQL, Docker y Python.
+
 ## Estructura del repositorio
 
 ```text
@@ -85,6 +99,8 @@ Sistemas_Distribuidos_Portafolio/
 ├── APE_4/
 ├── APE_5/
 ├── APE_6/
+├── APE_9/
+├── APE_11/
 └── README.md
 ```
 

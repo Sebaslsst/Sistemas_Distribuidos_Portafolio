@@ -1,0 +1,42 @@
+{
+    "02186c81-7edd-4330-8e5d-e7e0920d5189": {
+        "rondaId": "02186c81-7edd-4330-8e5d-e7e0920d5189",
+        "transaccionId": "RES-002",
+        "coordinador": 4,
+        "inicio": 1796961802385,
+        "votos": {
+            "1": "SI"
+        },
+        "estado": "APROBADA"
+    },
+    "3535e772-2d6a-428a-9a19-047bae7db908": {
+        "rondaId": "3535e772-2d6a-428a-9a19-047bae7db908",
+        "transaccionId": "RES-003",
+        "coordinador": 4,
+        "inicio": 1796962032450,
+        "votos": {
+            "1": "NO"
+        },
+        "estado": "SIN_MAYORIA"
+    },
+    "a03cb568-9d22-49f3-9226-d23a37525418": {
+        "rondaId": "a03cb568-9d22-49f3-9226-d23a37525418",
+        "transaccionId": "RES-004",
+        "coordinador": 4,
+        "inicio": 1796962179138,
+        "votos": {
+            "1": "NO"
+        },
+        "estado": "RECHAZADA"
+    },
+    "e574bcc9-6202-40fb-abd4-d8337d543504": {
+        "rondaId": "e574bcc9-6202-40fb-abd4-d8337d543504",
+        "transaccionId": "RES-001",
+        "coordinador": 4,
+        "inicio": 1796961667791,
+        "votos": {
+            "1": "SI"
+        },
+        "estado": "APROBADA"
+    }
+}

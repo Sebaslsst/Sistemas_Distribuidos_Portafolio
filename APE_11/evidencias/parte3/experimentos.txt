@@ -1,0 +1,96 @@
+
+======================================================================
+ESCENARIO A
+Nodos bizantinos: Ninguno
+======================================================================
+
+Transaccion: BIZ-A-1
+Ronda: 7c7da8e9-03cf-4a13-b996-8a1b89477952
+Nodo 1 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: SI
+
+Transaccion: BIZ-A-2
+Ronda: 0f69902f-71ba-4a44-93c8-4541e90c532e
+Nodo 1 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: SI
+
+Transaccion: BIZ-A-3
+Ronda: f3ebb8f3-81f2-471b-9e8e-98c1f38e6273
+Nodo 1 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: SI
+
+======================================================================
+ESCENARIO B
+Nodos bizantinos: [1]
+======================================================================
+
+Transaccion: BIZ-B-1
+Ronda: 5dd9976e-95ec-45e1-936c-561eda99128f
+Nodo 1 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 3 | NO: 1 | APROBADA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: SI
+
+Transaccion: BIZ-B-2
+Ronda: fe39c05d-b731-4581-be40-a36a1823c45b
+Nodo 1 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 3 | NO: 1 | APROBADA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: SI
+
+Transaccion: BIZ-B-3
+Ronda: d3d4629d-96e9-4c7b-9129-5d091f0da127
+Nodo 1 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 3 | NO: 1 | APROBADA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: SI
+
+======================================================================
+ESCENARIO C
+Nodos bizantinos: [1, 2]
+======================================================================
+
+Transaccion: BIZ-C-1
+Ronda: b4f6ed86-5af1-4a4b-975b-401b050ee3bd
+Nodo 1 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 2 | NO: 2 | SIN_MAYORIA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: NO
+
+Transaccion: BIZ-C-2
+Ronda: 596fca36-7a72-464f-b692-57e0f349af6c
+Nodo 1 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 2 | NO: 2 | SIN_MAYORIA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: NO
+
+Transaccion: BIZ-C-3
+Ronda: b6c9364c-b0b1-48dc-ab7b-2f32b6824d6d
+Nodo 1 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 2 | BIZANTINO | SI: 4 | NO: 0 | APROBADA
+Nodo 3 | HONESTO   | SI: 2 | NO: 2 | SIN_MAYORIA
+Nodo 4 | HONESTO   | SI: 4 | NO: 0 | APROBADA
+Acuerdo entre honestos: NO
+
+======================================================================
+RESUMEN DE EXPERIMENTOS
+======================================================================
+Escenario A | Bizantinos: 0 | Acuerdos: 3/3
+Escenario B | Bizantinos: 1 | Acuerdos: 3/3
+Escenario C | Bizantinos: 2 | Acuerdos: 0/3
+
+Resultados guardados correctamente.
