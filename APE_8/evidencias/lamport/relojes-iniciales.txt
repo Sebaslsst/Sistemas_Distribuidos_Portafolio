@@ -1,0 +1,25 @@
+===== PC1 =====
+{"evento": "INICIO", "nodo": "pc1", "utc": "2026-12-29T01:59:52.153766+00:00", "reloj": 0, "direccion": "192.168.56.10", "puerto": 5003}
+State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+LISTEN 0      5      192.168.56.10:5003      0.0.0.0:*   
+
+===== PC2 =====
+{"evento": "INICIO", "nodo": "pc2", "utc": "2026-12-29T01:59:52.496667+00:00", "reloj": 0, "direccion": "192.168.56.11", "puerto": 5003}
+State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+LISTEN 0      5      192.168.56.11:5003      0.0.0.0:*   
+
+===== PC3 =====
+{"evento": "INICIO", "nodo": "pc3", "utc": "2026-12-29T01:59:52.871724+00:00", "reloj": 0, "direccion": "192.168.56.12", "puerto": 5003}
+State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+LISTEN 0      5      192.168.56.12:5003      0.0.0.0:*   
+
+===== PC4 =====
+{"evento": "INICIO", "nodo": "pc4", "utc": "2026-12-29T01:59:52.919188+00:00", "reloj": 0, "direccion": "192.168.56.13", "puerto": 5003}
+State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+LISTEN 0      5      192.168.56.13:5003      0.0.0.0:*   
+
+===== PC5 =====
+{"evento": "INICIO", "nodo": "pc5", "utc": "2026-12-29T01:59:53.222504+00:00", "reloj": 0, "direccion": "192.168.56.14", "puerto": 5003}
+State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+LISTEN 0      5      192.168.56.14:5003      0.0.0.0:*   
+

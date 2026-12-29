@@ -1,0 +1,27 @@
+===== TRAMA 24 =====
+{
+    "tipo": "CONSULTA",
+    "origen": "pc1"
+}
+
+===== TRAMA 31 =====
+{
+    "tipo": "RESPUESTA",
+    "nodo": "pc2",
+    "tiempo_ns": 1798236361979298626
+}
+
+===== TRAMA 55 =====
+{
+    "tipo": "AJUSTE",
+    "origen": "pc1",
+    "offset_ns": -284955148316
+}
+
+===== TRAMA 75 =====
+{
+    "tipo": "CONFIRMACION",
+    "nodo": "pc2",
+    "tiempo_ns": 1798236077033869627
+}
+

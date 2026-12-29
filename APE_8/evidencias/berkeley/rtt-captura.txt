@@ -1,0 +1,28 @@
+NODO | FASE             | SOL. | RESP. | RTT (ms)
+----------------------------------------------------------
+pc3  | Consulta inicial |    7 |    13 |    0.525
+pc4  | Consulta inicial |    8 |    15 |    0.553
+pc5  | Consulta inicial |   23 |    33 |    1.502
+pc2  | Consulta inicial |   24 |    31 |    1.259
+pc3  | Ajuste           |   53 |    61 |    0.853
+pc2  | Ajuste           |   55 |    75 |    2.366
+pc5  | Ajuste           |   56 |    65 |    1.011
+pc4  | Ajuste           |   57 |    71 |    1.927
+pc2  | Verificacion     |   93 |   101 |    0.812
+pc3  | Verificacion     |   94 |   104 |    0.909
+pc5  | Verificacion     |   95 |   103 |    0.790
+pc4  | Verificacion     |   97 |   114 |    1.441
+pc2  | Verificacion     |  134 |   142 |    0.409
+pc3  | Verificacion     |  135 |   144 |    0.570
+pc5  | Verificacion     |  136 |   146 |    0.577
+pc4  | Verificacion     |  137 |   157 |    1.847
+pc2  | Verificacion     |  170 |   176 |    0.867
+pc4  | Verificacion     |  177 |   187 |    0.921
+pc5  | Verificacion     |  179 |   189 |    0.903
+pc3  | Verificacion     |  183 |   191 |    0.613
+
+===== RESUMEN =====
+Consulta inicial: 4
+Ajuste: 4
+Verificacion: 12
+Total intercambios: 20

@@ -1,0 +1,32 @@
+===== VALIDACION DEL ORDEN CAUSAL =====
+ORIGEN | DESTINO | ENVIO | RECEPCION | ESTADO
+---------------------------------------------------
+pc1    | pc2     |     1 | 2         | CORRECTO
+pc1    | pc3     |    11 | 12        | CORRECTO
+pc1    | pc4     |    13 | 14        | CORRECTO
+pc2    | pc3     |     3 | 4         | CORRECTO
+pc2    | pc4     |     4 | 8         | CORRECTO
+pc2    | pc5     |    17 | 18        | CORRECTO
+pc3    | pc4     |     5 | 6         | CORRECTO
+pc3    | pc5     |    13 | 14        | CORRECTO
+pc3    | pc1     |    14 | 15        | CORRECTO
+pc4    | pc5     |     7 | 8         | CORRECTO
+pc4    | pc1     |     9 | 12        | CORRECTO
+pc4    | pc2     |    15 | 18        | CORRECTO
+pc5    | pc1     |     9 | 10        | CORRECTO
+pc5    | pc2     |    15 | 16        | CORRECTO
+pc5    | pc3     |    19 | 20        | CORRECTO
+
+===== RESUMEN POR NODO =====
+pc1 | Enviados: 3 | Recibidos: 3 | Destinos: 3 | Reloj final: 15
+pc2 | Enviados: 3 | Recibidos: 3 | Destinos: 3 | Reloj final: 18
+pc3 | Enviados: 3 | Recibidos: 3 | Destinos: 3 | Reloj final: 20
+pc4 | Enviados: 3 | Recibidos: 3 | Destinos: 3 | Reloj final: 15
+pc5 | Enviados: 3 | Recibidos: 3 | Destinos: 3 | Reloj final: 19
+
+===== RESULTADO FINAL =====
+Envios: 15
+Recepciones: 15
+Confirmaciones: 15
+Errores: 0
+VALIDACION DE LAMPORT EXITOSA

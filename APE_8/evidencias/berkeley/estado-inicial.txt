@@ -1,0 +1,35 @@
+===== PC1 =====
+pc1
+2026-12-25 21:16:12.381874707 UTC
+NTP=yes
+NTPSynchronized=no
+Python 3.13.5
+
+===== PC2 =====
+pc2
+2026-12-25 21:16:12.791408832 UTC
+NTP=no
+NTPSynchronized=no
+Python 3.13.5
+
+===== PC3 =====
+pc3
+2026-12-25 21:16:14.197426321 UTC
+NTP=no
+NTPSynchronized=no
+Python 3.13.5
+
+===== PC4 =====
+pc4
+2026-12-25 21:16:14.617484739 UTC
+NTP=no
+NTPSynchronized=no
+Python 3.13.5
+
+===== PC5 =====
+pc5
+2026-12-25 21:16:15.073562863 UTC
+NTP=no
+NTPSynchronized=no
+Python 3.13.5
+

@@ -1,0 +1,10 @@
+{"evento": "INICIO", "nodo": "pc1", "utc": "2026-12-29T01:59:52.153766+00:00", "reloj": 0, "direccion": "192.168.56.10", "puerto": 5003}
+{"evento": "ENVIO", "nodo": "pc1", "utc": "2026-12-29T02:03:22.682501+00:00", "id": "41377d28-6e35-4ff5-821b-77e9b2b237e8", "destino": "pc2", "anterior": 0, "reloj": 1, "texto": "Mensaje ronda 1 desde PC1"}
+{"evento": "CONFIRMADO", "nodo": "pc1", "utc": "2026-12-29T02:03:22.684168+00:00", "id": "41377d28-6e35-4ff5-821b-77e9b2b237e8", "destino": "pc2", "rtt_ms": 1.447}
+{"evento": "RECEPCION", "nodo": "pc1", "utc": "2026-12-29T02:03:23.434802+00:00", "id": "e9471f50-7860-49e7-adad-718d4c4985dc", "origen": "pc5", "anterior": 1, "reloj_recibido": 9, "reloj": 10, "texto": "Mensaje ronda 1 desde PC5"}
+{"evento": "ENVIO", "nodo": "pc1", "utc": "2026-12-29T02:03:23.612876+00:00", "id": "c63bca70-7cf7-4958-86cd-7c1f2bf256cb", "destino": "pc3", "anterior": 10, "reloj": 11, "texto": "Mensaje ronda 2 desde PC1"}
+{"evento": "CONFIRMADO", "nodo": "pc1", "utc": "2026-12-29T02:03:23.614031+00:00", "id": "c63bca70-7cf7-4958-86cd-7c1f2bf256cb", "destino": "pc3", "rtt_ms": 1.007}
+{"evento": "RECEPCION", "nodo": "pc1", "utc": "2026-12-29T02:03:24.195393+00:00", "id": "d44f8c1b-0fec-4b26-b588-072e478f9e53", "origen": "pc4", "anterior": 11, "reloj_recibido": 9, "reloj": 12, "texto": "Mensaje ronda 2 desde PC4"}
+{"evento": "ENVIO", "nodo": "pc1", "utc": "2026-12-29T02:03:24.561416+00:00", "id": "4e7f681a-a1ed-4c41-bbce-887972366922", "destino": "pc4", "anterior": 12, "reloj": 13, "texto": "Mensaje ronda 3 desde PC1"}
+{"evento": "CONFIRMADO", "nodo": "pc1", "utc": "2026-12-29T02:03:24.563099+00:00", "id": "4e7f681a-a1ed-4c41-bbce-887972366922", "destino": "pc4", "rtt_ms": 1.541}
+{"evento": "RECEPCION", "nodo": "pc1", "utc": "2026-12-29T02:03:24.928965+00:00", "id": "fd48d499-d17d-4c26-a396-4df0212c2bb4", "origen": "pc3", "anterior": 13, "reloj_recibido": 14, "reloj": 15, "texto": "Mensaje ronda 3 desde PC3"}

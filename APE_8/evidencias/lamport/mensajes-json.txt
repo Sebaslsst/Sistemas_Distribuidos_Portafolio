@@ -1,0 +1,16 @@
+===== TRAMA 4 =====
+{
+    "tipo": "MENSAJE",
+    "id": "41377d28-6e35-4ff5-821b-77e9b2b237e8",
+    "origen": "pc1",
+    "destino": "pc2",
+    "reloj": 1,
+    "texto": "Mensaje ronda 1 desde PC1"
+}
+
+===== TRAMA 6 =====
+{
+    "tipo": "ACK",
+    "id": "41377d28-6e35-4ff5-821b-77e9b2b237e8"
+}
+

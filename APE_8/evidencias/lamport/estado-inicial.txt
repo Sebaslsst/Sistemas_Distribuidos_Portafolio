@@ -1,0 +1,40 @@
+===== PC1 =====
+pc1
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 
+enp0s8           UP             192.168.56.10/24 
+Python 3.13.5
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC2 =====
+pc2
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 
+enp0s8           UP             192.168.56.11/24 
+Python 3.13.5
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC3 =====
+pc3
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 
+enp0s8           UP             192.168.56.12/24 
+Python 3.13.5
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC4 =====
+pc4
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 
+enp0s8           UP             192.168.56.13/24 
+Python 3.13.5
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC5 =====
+pc5
+lo               UNKNOWN        127.0.0.1/8 
+enp0s3           UP             10.0.2.15/24 
+enp0s8           UP             192.168.56.14/24 
+Python 3.13.5
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+

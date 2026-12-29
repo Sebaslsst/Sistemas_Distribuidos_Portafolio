@@ -1,0 +1,15 @@
+==============================================================================
+ALGORITMO DE CRISTIAN - RESULTADOS TCP Y UDP
+==============================================================================
+
+PROTOCOLO: TCP
+PC2 | RTT promedio: 2.651 ms | Offset inicial: 301.166 s | Offset residual: 0.433 ms
+PC3 | RTT promedio: 2.320 ms | Offset inicial: 301.166 s | Offset residual: 0.288 ms
+PC4 | RTT promedio: 2.524 ms | Offset inicial: 301.166 s | Offset residual: -0.063 ms
+PC5 | RTT promedio: 2.608 ms | Offset inicial: 301.167 s | Offset residual: -0.973 ms
+
+PROTOCOLO: UDP
+PC2 | RTT promedio: 1.605 ms | Offset inicial: 299.999 s | Offset residual: 0.267 ms
+PC3 | RTT promedio: 1.239 ms | Offset inicial: 300.000 s | Offset residual: -0.024 ms
+PC4 | RTT promedio: 1.626 ms | Offset inicial: 300.000 s | Offset residual: 0.104 ms
+PC5 | RTT promedio: 1.752 ms | Offset inicial: 299.999 s | Offset residual: -0.057 ms

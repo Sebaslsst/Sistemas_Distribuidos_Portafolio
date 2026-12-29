@@ -10,6 +10,12 @@ https://drive.google.com/drive/folders/1E5HgL2HcdklDPPOi2DqGj6l1P2xhos7a?usp=sha
 
 ## Prácticas desarrolladas
 
+### APE 1 - Investigación teórica
+
+Actividad de investigación correspondiente a la asignatura de Sistemas Distribuidos.
+
+**Nota:** Esta práctica es de carácter teórico y documental, por lo que no requiere código fuente ni instrucciones de ejecución.
+
 ### APE 2 - Comunicación cliente-servidor
 
 Implementación de mecanismos de comunicación entre un cliente y un servidor mediante programas desarrollados en Python y Java.
@@ -76,9 +82,42 @@ Implementación de componentes para recibir y procesar mensajes de telemetría v
 
 **Tecnologías:** Java, Spring Boot, Spring AMQP, RabbitMQ, Maven, Docker y H2.
 
+### APE 7 - Investigación teórica
+
+Actividad de investigación relacionada con los sistemas distribuidos.
+
+**Nota:** Esta práctica es de carácter teórico y documental, por lo que no requiere código fuente ni instrucciones de ejecución.
+
+### APE 8 - Sincronización de relojes distribuidos
+
+Implementación experimental de los algoritmos de Cristian, Berkeley, Lamport y relojes vectoriales sobre cinco máquinas virtuales Debian.
+
+- Sincronización física mediante TCP y UDP.
+- Ordenamiento causal de eventos.
+- Identificación de eventos concurrentes.
+- Captura y análisis de tráfico de red.
+- Comparación de latencias RTT.
+
+**Tecnologías:** Python, VirtualBox, TCP, UDP, Wireshark y TShark.
+
+[Instrucciones de ejecución](APE_8/README.md)
+
 ### APE 9 - Exclusión mutua distribuida
 
 Implementación y comparación de algoritmos de exclusión mutua distribuida.
+
+### APE 10 - Algoritmo de elección Bully
+
+Simulación de la elección de un coordinador ante fallas en un sistema distribuido.
+
+- Detección de fallas del coordinador.
+- Intercambio de mensajes ELECTION, OK y COORDINATOR.
+- Pruebas con 5, 10, 15 y 20 procesos.
+- Medición de mensajes y tiempo de convergencia.
+
+**Tecnologías:** Java.
+
+[Instrucciones de ejecución](APE_10/README.md)
 
 ### APE 11 - Tolerancia a fallas bizantinas
 

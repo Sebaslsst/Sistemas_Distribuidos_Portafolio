@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="550" y="36" text-anchor="middle" font-size="24" font-weight="bold">Variacion del RTT por algoritmo</text>
+<text x="550" y="60" text-anchor="middle" font-size="14">Mediciones obtenidas de capturas Wireshark / TShark</text>
+<line x1="90" y1="450.0" x2="1010" y2="450.0" stroke="#e2e8f0"/>
+<text x="78" y="455.0" text-anchor="end" font-size="12">0.00</text>
+<line x1="90" y1="390.0" x2="1010" y2="390.0" stroke="#e2e8f0"/>
+<text x="78" y="395.0" text-anchor="end" font-size="12">0.50</text>
+<line x1="90" y1="330.0" x2="1010" y2="330.0" stroke="#e2e8f0"/>
+<text x="78" y="335.0" text-anchor="end" font-size="12">1.00</text>
+<line x1="90" y1="270.0" x2="1010" y2="270.0" stroke="#e2e8f0"/>
+<text x="78" y="275.0" text-anchor="end" font-size="12">1.50</text>
+<line x1="90" y1="210.0" x2="1010" y2="210.0" stroke="#e2e8f0"/>
+<text x="78" y="215.0" text-anchor="end" font-size="12">2.00</text>
+<line x1="90" y1="150.0" x2="1010" y2="150.0" stroke="#e2e8f0"/>
+<text x="78" y="155.0" text-anchor="end" font-size="12">2.50</text>
+<line x1="90" y1="90.0" x2="1010" y2="90.0" stroke="#e2e8f0"/>
+<text x="78" y="95.0" text-anchor="end" font-size="12">3.00</text>
+<text x="90.0" y="472" text-anchor="middle" font-size="11">1</text>
+<text x="138.42105263157896" y="472" text-anchor="middle" font-size="11">2</text>
+<text x="186.8421052631579" y="472" text-anchor="middle" font-size="11">3</text>
+<text x="235.26315789473685" y="472" text-anchor="middle" font-size="11">4</text>
+<text x="283.6842105263158" y="472" text-anchor="middle" font-size="11">5</text>
+<text x="332.10526315789474" y="472" text-anchor="middle" font-size="11">6</text>
+<text x="380.5263157894737" y="472" text-anchor="middle" font-size="11">7</text>
+<text x="428.94736842105266" y="472" text-anchor="middle" font-size="11">8</text>
+<text x="477.36842105263156" y="472" text-anchor="middle" font-size="11">9</text>
+<text x="525.7894736842105" y="472" text-anchor="middle" font-size="11">10</text>
+<text x="574.2105263157895" y="472" text-anchor="middle" font-size="11">11</text>
+<text x="622.6315789473684" y="472" text-anchor="middle" font-size="11">12</text>
+<text x="671.0526315789474" y="472" text-anchor="middle" font-size="11">13</text>
+<text x="719.4736842105264" y="472" text-anchor="middle" font-size="11">14</text>
+<text x="767.8947368421053" y="472" text-anchor="middle" font-size="11">15</text>
+<text x="816.3157894736842" y="472" text-anchor="middle" font-size="11">16</text>
+<text x="864.7368421052631" y="472" text-anchor="middle" font-size="11">17</text>
+<text x="913.1578947368421" y="472" text-anchor="middle" font-size="11">18</text>
+<text x="961.578947368421" y="472" text-anchor="middle" font-size="11">19</text>
+<text x="1010.0" y="472" text-anchor="middle" font-size="11">20</text>
+<polyline points="90.0,234.72 138.42105263157896,179.28000000000003 186.8421052631579,199.43999999999997 235.26315789473685,98.16000000000003" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="90.0" cy="234.72" r="4" fill="#2563eb"/>
+<circle cx="138.42105263157896" cy="179.28000000000003" r="4" fill="#2563eb"/>
+<circle cx="186.8421052631579" cy="199.43999999999997" r="4" fill="#2563eb"/>
+<circle cx="235.26315789473685" cy="98.16000000000003" r="4" fill="#2563eb"/>
+<polyline points="90.0,357.12 138.42105263157896,272.4 186.8421052631579,221.88 235.26315789473685,316.20000000000005" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+<circle cx="90.0" cy="357.12" r="4" fill="#ea580c"/>
+<circle cx="138.42105263157896" cy="272.4" r="4" fill="#ea580c"/>
+<circle cx="186.8421052631579" cy="221.88" r="4" fill="#ea580c"/>
+<circle cx="235.26315789473685" cy="316.20000000000005" r="4" fill="#ea580c"/>
+<polyline points="90.0,387.0 138.42105263157896,383.64 186.8421052631579,269.76 235.26315789473685,298.92 283.6842105263158,347.64 332.10526315789474,166.07999999999998 380.5263157894737,328.68 428.94736842105266,218.76 477.36842105263156,352.56 525.7894736842105,340.92 574.2105263157895,355.2 622.6315789473684,277.08000000000004 671.0526315789474,400.92 719.4736842105264,381.6 767.8947368421053,380.76 816.3157894736842,228.36 864.7368421052631,345.96 913.1578947368421,339.48 961.578947368421,341.64 1010.0,376.44" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="90.0" cy="387.0" r="4" fill="#16a34a"/>
+<circle cx="138.42105263157896" cy="383.64" r="4" fill="#16a34a"/>
+<circle cx="186.8421052631579" cy="269.76" r="4" fill="#16a34a"/>
+<circle cx="235.26315789473685" cy="298.92" r="4" fill="#16a34a"/>
+<circle cx="283.6842105263158" cy="347.64" r="4" fill="#16a34a"/>
+<circle cx="332.10526315789474" cy="166.07999999999998" r="4" fill="#16a34a"/>
+<circle cx="380.5263157894737" cy="328.68" r="4" fill="#16a34a"/>
+<circle cx="428.94736842105266" cy="218.76" r="4" fill="#16a34a"/>
+<circle cx="477.36842105263156" cy="352.56" r="4" fill="#16a34a"/>
+<circle cx="525.7894736842105" cy="340.92" r="4" fill="#16a34a"/>
+<circle cx="574.2105263157895" cy="355.2" r="4" fill="#16a34a"/>
+<circle cx="622.6315789473684" cy="277.08000000000004" r="4" fill="#16a34a"/>
+<circle cx="671.0526315789474" cy="400.92" r="4" fill="#16a34a"/>
+<circle cx="719.4736842105264" cy="381.6" r="4" fill="#16a34a"/>
+<circle cx="767.8947368421053" cy="380.76" r="4" fill="#16a34a"/>
+<circle cx="816.3157894736842" cy="228.36" r="4" fill="#16a34a"/>
+<circle cx="864.7368421052631" cy="345.96" r="4" fill="#16a34a"/>
+<circle cx="913.1578947368421" cy="339.48" r="4" fill="#16a34a"/>
+<circle cx="961.578947368421" cy="341.64" r="4" fill="#16a34a"/>
+<circle cx="1010.0" cy="376.44" r="4" fill="#16a34a"/>
+<polyline points="90.0,306.24 138.42105263157896,354.6 186.8421052631579,310.8 235.26315789473685,331.44 283.6842105263158,334.08 332.10526315789474,363.6 380.5263157894737,283.68 428.94736842105266,332.76 477.36842105263156,337.2 525.7894736842105,312.6 574.2105263157895,319.08000000000004 622.6315789473684,325.44 671.0526315789474,312.12 719.4736842105264,320.15999999999997 767.8947368421053,337.44" fill="none" stroke="#9333ea" stroke-width="2.5"/>
+<circle cx="90.0" cy="306.24" r="4" fill="#9333ea"/>
+<circle cx="138.42105263157896" cy="354.6" r="4" fill="#9333ea"/>
+<circle cx="186.8421052631579" cy="310.8" r="4" fill="#9333ea"/>
+<circle cx="235.26315789473685" cy="331.44" r="4" fill="#9333ea"/>
+<circle cx="283.6842105263158" cy="334.08" r="4" fill="#9333ea"/>
+<circle cx="332.10526315789474" cy="363.6" r="4" fill="#9333ea"/>
+<circle cx="380.5263157894737" cy="283.68" r="4" fill="#9333ea"/>
+<circle cx="428.94736842105266" cy="332.76" r="4" fill="#9333ea"/>
+<circle cx="477.36842105263156" cy="337.2" r="4" fill="#9333ea"/>
+<circle cx="525.7894736842105" cy="312.6" r="4" fill="#9333ea"/>
+<circle cx="574.2105263157895" cy="319.08000000000004" r="4" fill="#9333ea"/>
+<circle cx="622.6315789473684" cy="325.44" r="4" fill="#9333ea"/>
+<circle cx="671.0526315789474" cy="312.12" r="4" fill="#9333ea"/>
+<circle cx="719.4736842105264" cy="320.15999999999997" r="4" fill="#9333ea"/>
+<circle cx="767.8947368421053" cy="337.44" r="4" fill="#9333ea"/>
+<polyline points="90.0,332.28000000000003 138.42105263157896,347.28000000000003 186.8421052631579,307.79999999999995 235.26315789473685,321.84000000000003 283.6842105263158,259.43999999999994 332.10526315789474,283.44000000000005" fill="none" stroke="#0891b2" stroke-width="2.5"/>
+<circle cx="90.0" cy="332.28000000000003" r="4" fill="#0891b2"/>
+<circle cx="138.42105263157896" cy="347.28000000000003" r="4" fill="#0891b2"/>
+<circle cx="186.8421052631579" cy="307.79999999999995" r="4" fill="#0891b2"/>
+<circle cx="235.26315789473685" cy="321.84000000000003" r="4" fill="#0891b2"/>
+<circle cx="283.6842105263158" cy="259.43999999999994" r="4" fill="#0891b2"/>
+<circle cx="332.10526315789474" cy="283.44000000000005" r="4" fill="#0891b2"/>
+<rect x="90" y="525" width="16" height="12" fill="#2563eb"/>
+<text x="113" y="536" font-size="14">Cristian TCP</text>
+<rect x="285" y="525" width="16" height="12" fill="#ea580c"/>
+<text x="308" y="536" font-size="14">Cristian UDP</text>
+<rect x="480" y="525" width="16" height="12" fill="#16a34a"/>
+<text x="503" y="536" font-size="14">Berkeley</text>
+<rect x="675" y="525" width="16" height="12" fill="#9333ea"/>
+<text x="698" y="536" font-size="14">Lamport</text>
+<rect x="870" y="525" width="16" height="12" fill="#0891b2"/>
+<text x="893" y="536" font-size="14">Vectoriales</text>
+<text x="550" y="495" text-anchor="middle" font-size="14">Indice de muestra por algoritmo</text>
+<text x="25" y="270" transform="rotate(-90 25 270)" text-anchor="middle" font-size="14">RTT (ms)</text>
+<text x="550" y="580" text-anchor="middle" font-size="13">Cristian: PC2, sin calibracion. Las series pertenecen a experimentos independientes.</text>
+</g></svg>

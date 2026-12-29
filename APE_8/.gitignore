@@ -1,0 +1,36 @@
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Maquinas virtuales
+maquinas/
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.sav
+*.iso
+
+# Capturas temporales y sin filtrar
+capturas/*bruto*
+capturas/*vacio*
+capturas/prueba-*
+
+# Credenciales
+.ssh/
+.env
+*.pem
+*.key
+*.p12
+*.jks
+id_rsa*
+id_ed25519*
+ape8_ed25519*
+
+# Archivos temporales
+*.tmp
+*.swp
+*.bak

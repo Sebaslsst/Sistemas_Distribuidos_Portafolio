@@ -1,0 +1,32 @@
+===== TRAMA 4 =====
+{
+    "tipo": "MENSAJE",
+    "id": "97aee51e-4aed-466a-93c9-a348e0f1bd50",
+    "origen": "pc2",
+    "destino": "pc3",
+    "vector": [
+        0,
+        1,
+        0,
+        0,
+        0
+    ],
+    "texto": "Evento A independiente"
+}
+
+===== TRAMA 14 =====
+{
+    "tipo": "MENSAJE",
+    "id": "468f72d6-ddfa-46e4-9bff-c258fbb64741",
+    "origen": "pc1",
+    "destino": "pc3",
+    "vector": [
+        1,
+        0,
+        0,
+        0,
+        0
+    ],
+    "texto": "Evento B independiente"
+}
+

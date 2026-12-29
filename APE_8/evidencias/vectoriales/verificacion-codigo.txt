@@ -1,0 +1,12 @@
+===== ARCHIVO ORIGINAL =====
+5adad5684f89011945156b2e99e4ea9418447952de037cfd1d06d0ba60354863  scripts/vectoriales/vectoriales.py
+===== PC1 =====
+5adad5684f89011945156b2e99e4ea9418447952de037cfd1d06d0ba60354863  /home/sebastian/ape8/vectoriales.py
+===== PC2 =====
+5adad5684f89011945156b2e99e4ea9418447952de037cfd1d06d0ba60354863  /home/sebastian/ape8/vectoriales.py
+===== PC3 =====
+5adad5684f89011945156b2e99e4ea9418447952de037cfd1d06d0ba60354863  /home/sebastian/ape8/vectoriales.py
+===== PC4 =====
+5adad5684f89011945156b2e99e4ea9418447952de037cfd1d06d0ba60354863  /home/sebastian/ape8/vectoriales.py
+===== PC5 =====
+5adad5684f89011945156b2e99e4ea9418447952de037cfd1d06d0ba60354863  /home/sebastian/ape8/vectoriales.py

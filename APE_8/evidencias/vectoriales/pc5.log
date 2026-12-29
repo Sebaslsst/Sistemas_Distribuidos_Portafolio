@@ -1,0 +1,5 @@
+{"evento": "INICIO", "nodo": "pc5", "utc": "2026-12-29T02:16:09.838727+00:00", "vector": [0, 0, 0, 0, 0], "direccion": "192.168.56.14", "puerto": 5004}
+{"evento": "RECEPCION", "nodo": "pc5", "utc": "2026-12-29T02:18:51.935650+00:00", "id": "cbd06ed0-72fb-4754-9557-9f90a7f055bc", "origen": "pc4", "anterior": [0, 0, 0, 0, 0], "vector_recibido": [1, 1, 3, 2, 0], "vector": [1, 1, 3, 2, 1], "texto": "Propagacion causal desde PC4"}
+{"evento": "ENVIO", "nodo": "pc5", "utc": "2026-12-29T02:18:52.154329+00:00", "id": "f85a6f86-fca8-4b2e-973f-4df07e82bc98", "destino": "pc1", "anterior": [1, 1, 3, 2, 1], "vector": [1, 1, 3, 2, 2], "texto": "Propagacion causal desde PC5"}
+{"evento": "CONFIRMADO", "nodo": "pc5", "utc": "2026-12-29T02:18:52.156358+00:00", "id": "f85a6f86-fca8-4b2e-973f-4df07e82bc98", "destino": "pc1", "rtt_ms": 1.785}
+{"evento": "LOCAL", "nodo": "pc5", "utc": "2026-12-29T02:20:00.071057+00:00", "anterior": [1, 1, 3, 2, 2], "vector": [1, 1, 3, 2, 3], "texto": "Evento interno PC5"}

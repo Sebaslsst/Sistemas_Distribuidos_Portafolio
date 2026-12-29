@@ -1,0 +1,12 @@
+===== ARCHIVO ORIGINAL =====
+6b52a49d92fc15053977aa44fa3377507ae72ecfb283b735e7f262b6f4c424ed  scripts/lamport/lamport.py
+===== PC1 =====
+6b52a49d92fc15053977aa44fa3377507ae72ecfb283b735e7f262b6f4c424ed  /home/sebastian/ape8/lamport.py
+===== PC2 =====
+6b52a49d92fc15053977aa44fa3377507ae72ecfb283b735e7f262b6f4c424ed  /home/sebastian/ape8/lamport.py
+===== PC3 =====
+6b52a49d92fc15053977aa44fa3377507ae72ecfb283b735e7f262b6f4c424ed  /home/sebastian/ape8/lamport.py
+===== PC4 =====
+6b52a49d92fc15053977aa44fa3377507ae72ecfb283b735e7f262b6f4c424ed  /home/sebastian/ape8/lamport.py
+===== PC5 =====
+6b52a49d92fc15053977aa44fa3377507ae72ecfb283b735e7f262b6f4c424ed  /home/sebastian/ape8/lamport.py

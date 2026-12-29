@@ -1,0 +1,30 @@
+===== PC1 =====
+pc1
+NTP=yes
+NTPSynchronized=yes
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC2 =====
+pc2
+NTP=yes
+NTPSynchronized=yes
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC3 =====
+pc3
+NTP=yes
+NTPSynchronized=yes
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC4 =====
+pc4
+NTP=yes
+NTPSynchronized=yes
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+
+===== PC5 =====
+pc5
+NTP=yes
+NTPSynchronized=yes
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+

@@ -1,0 +1,10 @@
+===== PC1 =====
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+===== PC2 =====
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+===== PC3 =====
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+===== PC4 =====
+State Recv-Q Send-Q Local Address:Port Peer Address:Port
+===== PC5 =====
+State Recv-Q Send-Q Local Address:Port Peer Address:Port

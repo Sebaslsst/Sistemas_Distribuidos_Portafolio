@@ -1,0 +1,123 @@
+===== RONDA 1 =====
+===== PC1 --> PC2 =====
+{
+  "tipo": "OK",
+  "id": "41377d28-6e35-4ff5-821b-77e9b2b237e8",
+  "reloj_envio": 1,
+  "rtt_ms": 1.447
+}
+
+===== PC2 --> PC3 =====
+{
+  "tipo": "OK",
+  "id": "f520e481-974b-4cde-a78d-849bdfde2207",
+  "reloj_envio": 3,
+  "rtt_ms": 1.35
+}
+
+===== PC3 --> PC4 =====
+{
+  "tipo": "OK",
+  "id": "9f217bbb-3f0b-4951-978c-5bffb3532f4b",
+  "reloj_envio": 5,
+  "rtt_ms": 1.601
+}
+
+===== PC4 --> PC5 =====
+{
+  "tipo": "OK",
+  "id": "abe517be-335c-46eb-833f-2b43e02efd36",
+  "reloj_envio": 7,
+  "rtt_ms": 1.335
+}
+
+===== PC5 --> PC1 =====
+{
+  "tipo": "OK",
+  "id": "e9471f50-7860-49e7-adad-718d4c4985dc",
+  "reloj_envio": 9,
+  "rtt_ms": 1.488
+}
+
+===== RONDA 2 =====
+===== PC1 --> PC3 =====
+{
+  "tipo": "OK",
+  "id": "c63bca70-7cf7-4958-86cd-7c1f2bf256cb",
+  "reloj_envio": 11,
+  "rtt_ms": 1.007
+}
+
+===== PC2 --> PC4 =====
+{
+  "tipo": "OK",
+  "id": "b76be563-9799-4e76-905e-0d5c758c524e",
+  "reloj_envio": 4,
+  "rtt_ms": 1.382
+}
+
+===== PC3 --> PC5 =====
+{
+  "tipo": "OK",
+  "id": "3f600e02-81df-4a6d-b4f7-cee6c7441f9a",
+  "reloj_envio": 13,
+  "rtt_ms": 1.207
+}
+
+===== PC4 --> PC1 =====
+{
+  "tipo": "OK",
+  "id": "d44f8c1b-0fec-4b26-b588-072e478f9e53",
+  "reloj_envio": 9,
+  "rtt_ms": 1.396
+}
+
+===== PC5 --> PC2 =====
+{
+  "tipo": "OK",
+  "id": "619417f1-433d-4c3a-8d50-318b2e888896",
+  "reloj_envio": 15,
+  "rtt_ms": 1.353
+}
+
+===== RONDA 3 =====
+===== PC1 --> PC4 =====
+{
+  "tipo": "OK",
+  "id": "4e7f681a-a1ed-4c41-bbce-887972366922",
+  "reloj_envio": 13,
+  "rtt_ms": 1.541
+}
+
+===== PC2 --> PC5 =====
+{
+  "tipo": "OK",
+  "id": "af754a23-86b7-42e6-b273-755cd98877b2",
+  "reloj_envio": 17,
+  "rtt_ms": 0.945
+}
+
+===== PC3 --> PC1 =====
+{
+  "tipo": "OK",
+  "id": "fd48d499-d17d-4c26-a396-4df0212c2bb4",
+  "reloj_envio": 14,
+  "rtt_ms": 1.145
+}
+
+===== PC4 --> PC2 =====
+{
+  "tipo": "OK",
+  "id": "59d325a2-92c7-4a4a-be73-d7ebaacaeb48",
+  "reloj_envio": 15,
+  "rtt_ms": 1.424
+}
+
+===== PC5 --> PC3 =====
+{
+  "tipo": "OK",
+  "id": "211e2683-d90c-4ff2-a755-9bfc5635f9f8",
+  "reloj_envio": 19,
+  "rtt_ms": 1.281
+}
+

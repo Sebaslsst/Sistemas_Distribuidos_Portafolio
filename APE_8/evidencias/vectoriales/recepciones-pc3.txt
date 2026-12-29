@@ -1,0 +1,14 @@
+===== RECEPCION =====
+Origen: pc2
+Mensaje: Evento A independiente
+Vector anterior: [0, 0, 0, 0, 0]
+Vector recibido: [0, 1, 0, 0, 0]
+Vector resultante: [0, 1, 1, 0, 0]
+
+===== RECEPCION =====
+Origen: pc1
+Mensaje: Evento B independiente
+Vector anterior: [0, 1, 1, 0, 0]
+Vector recibido: [1, 0, 0, 0, 0]
+Vector resultante: [1, 1, 2, 0, 0]
+
