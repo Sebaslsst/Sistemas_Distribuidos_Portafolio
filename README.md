@@ -34,6 +34,8 @@ El proyecto contiene:
 
 **Tecnologías:** Python y Java.
 
+[Instrucciones de ejecución](APE_2/README_APE2.md)
+
 [Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE2.pdf)
 
 ### APE 3 - Concurrencia y sincronización
@@ -47,6 +49,8 @@ Implementación de cinco ejercicios de concurrencia mediante microservicios inde
 - **Ejercicio 5:** coordinación de tareas mediante semáforos encadenados.
 
 **Tecnologías:** Java 25, Spring Boot, Maven, JavaScript y Vite.
+
+[Instrucciones de ejecución](APE_3/README_APE3.md)
 
 [Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE3.pdf)
 
@@ -64,6 +68,8 @@ El proyecto incluye:
 - `requirements.txt`: dependencias de Python.
 
 **Tecnologías:** Python, comunicación IPC y arquitectura cliente-servidor.
+
+[Instrucciones de ejecución](APE_4/README_APE4.md)
 
 [Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE4.pdf)
 
@@ -96,6 +102,8 @@ Implementación de componentes para recibir y procesar mensajes de telemetría v
 - Exposición de endpoints REST para consultar información de la flota.
 
 **Tecnologías:** Java, Spring Boot, Spring AMQP, RabbitMQ, Maven, Docker y H2.
+
+[Instrucciones de ejecución](APE_6/README_APE6.md)
 
 [Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE6.pdf)
 
