@@ -5,8 +5,11 @@ Repositorio académico de las prácticas desarrolladas en la asignatura de **Sis
 
 Las actividades abarcan comunicación cliente-servidor, concurrencia, comunicación entre procesos, arquitectura distribuida, mensajería asíncrona y desarrollo de servicios utilizando Python, Java, Spring Boot, MQTT y RabbitMQ.
 
-## Link con los reportes de las prácticas
-https://drive.google.com/drive/folders/1E5HgL2HcdklDPPOi2DqGj6l1P2xhos7a?usp=sharing
+## Informes académicos
+
+Los informes correspondientes a las 11 prácticas de Aprendizaje Práctico Experimental (APE) se encuentran disponibles en formato PDF dentro de este repositorio.
+
+[Consultar todos los informes académicos](Informes/)
 
 ## Prácticas desarrolladas
 
@@ -15,6 +18,8 @@ https://drive.google.com/drive/folders/1E5HgL2HcdklDPPOi2DqGj6l1P2xhos7a?usp=sha
 Actividad de investigación correspondiente a la asignatura de Sistemas Distribuidos.
 
 **Nota:** Esta práctica es de carácter teórico y documental, por lo que no requiere código fuente ni instrucciones de ejecución.
+
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE1.pdf)
 
 ### APE 2 - Comunicación cliente-servidor
 
@@ -29,6 +34,8 @@ El proyecto contiene:
 
 **Tecnologías:** Python y Java.
 
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE2.pdf)
+
 ### APE 3 - Concurrencia y sincronización
 
 Implementación de cinco ejercicios de concurrencia mediante microservicios independientes con Spring Boot y una interfaz web desarrollada con Vite.
@@ -40,6 +47,8 @@ Implementación de cinco ejercicios de concurrencia mediante microservicios inde
 - **Ejercicio 5:** coordinación de tareas mediante semáforos encadenados.
 
 **Tecnologías:** Java 25, Spring Boot, Maven, JavaScript y Vite.
+
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE3.pdf)
 
 ### APE 4 - Arquitectura distribuida e IPC
 
@@ -56,6 +65,8 @@ El proyecto incluye:
 
 **Tecnologías:** Python, comunicación IPC y arquitectura cliente-servidor.
 
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE4.pdf)
+
 ### APE 5 - Mensajería distribuida con MQTT y RabbitMQ
 
 Implementación de un sistema de simulación de sensores IoT para el monitoreo de una flota vehicular.
@@ -68,6 +79,10 @@ Implementación de un sistema de simulación de sensores IoT para el monitoreo d
 - Scripts de pruebas y verificación de resultados.
 
 **Tecnologías:** Python, MQTT, Mosquitto, RabbitMQ, Docker y SQLite.
+
+[Instrucciones de ejecución](APE_5/README.md)
+
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE5.pdf)
 
 ### APE 6 - Microservicios con RabbitMQ y Spring Boot
 
@@ -82,11 +97,15 @@ Implementación de componentes para recibir y procesar mensajes de telemetría v
 
 **Tecnologías:** Java, Spring Boot, Spring AMQP, RabbitMQ, Maven, Docker y H2.
 
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE6.pdf)
+
 ### APE 7 - Investigación teórica
 
 Actividad de investigación relacionada con los sistemas distribuidos.
 
 **Nota:** Esta práctica es de carácter teórico y documental, por lo que no requiere código fuente ni instrucciones de ejecución.
+
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE7.pdf)
 
 ### APE 8 - Sincronización de relojes distribuidos
 
@@ -102,9 +121,15 @@ Implementación experimental de los algoritmos de Cristian, Berkeley, Lamport y 
 
 [Instrucciones de ejecución](APE_8/README.md)
 
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE8.pdf)
+
 ### APE 9 - Exclusión mutua distribuida
 
 Implementación y comparación de algoritmos de exclusión mutua distribuida.
+
+[Instrucciones de ejecución](APE_9/README.md)
+
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE9.pdf)
 
 ### APE 10 - Algoritmo de elección Bully
 
@@ -119,6 +144,8 @@ Simulación de la elección de un coordinador ante fallas en un sistema distribu
 
 [Instrucciones de ejecución](APE_10/README.md)
 
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE10.pdf)
+
 ### APE 11 - Tolerancia a fallas bizantinas
 
 - Elección de coordinador mediante Bully.
@@ -129,6 +156,10 @@ Simulación de la elección de un coordinador ante fallas en un sistema distribu
 
 **Tecnologías:** Java, Spring Boot, RabbitMQ, PostgreSQL, Docker y Python.
 
+[Instrucciones de ejecución](APE_11/README.md)
+
+[Consultar informe PDF](Informes/S%C3%A1nchez_Leonardo_APE11.pdf)
+
 ## Estructura del repositorio
 
 ```text
@@ -138,12 +169,18 @@ Sistemas_Distribuidos_Portafolio/
 ├── APE_4/
 ├── APE_5/
 ├── APE_6/
+├── APE_8/
 ├── APE_9/
+├── APE_10/
 ├── APE_11/
+├── Informes/
+│   └── Informes PDF de las APE 1 a 11
 └── README.md
 ```
 
-Cada carpeta contiene el código fuente y los archivos de configuración correspondientes a su práctica.
+Las carpetas de las prácticas contienen el código fuente, los archivos de configuración y, cuando corresponde, las evidencias e instrucciones de ejecución.
+
+Las APE 1 y 7 corresponden a investigaciones teóricas, por lo que sus entregables se encuentran únicamente en la carpeta de informes académicos.
 
 ## Tecnologías utilizadas
 
@@ -161,7 +198,7 @@ Documentar las actividades práctico-experimentales desarrolladas durante la asi
 
 ## Autor
 
-**Leonardo Sebastian Sámchez Torres**  
+**Leonardo Sebastian Sánchez Torres**  
 Carrera de Computación  
 Universidad Nacional de Loja
 
